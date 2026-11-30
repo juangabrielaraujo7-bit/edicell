@@ -64,3 +64,7 @@ input::placeholder{color:#777}
  .top-phone{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Orange finish on the service illustrations, preserving their cutouts and layout. */
+.services-section .service-product,
+.services-section .service-image > img{filter:hue-rotate(170deg) saturate(1.2)}
